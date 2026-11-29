@@ -280,6 +280,14 @@ $wgPageFormsRedLinksCheckOnlyLocalProps = true;
 
 wfLoadExtension( 'ParserFunctions', "$ysyExtensionsPath/ParserFunctions/extension.json" );
 
+wfLoadExtension( 'ParserMigration', "$ysyExtensionsPath/ParserMigration/extension.json" );
+/// ParserMigration：全站及所有用户（含未登录用户）默认使用传统解析器渲染，
+/// 仅当用户在参数设置（编辑 → 开发者工具）中明确选择始终使用Parsoid时才以Parsoid渲染
+$wgParserMigrationEnableParsoidArticlePages = false;
+$wgParserMigrationEnableParsoidDiscussionTools = false;
+$wgParserMigrationEnableQueryString = false; # 禁用 ?useparsoid= 查询参数临时切换，防止绕过用户明确选择
+$wgDefaultUserOptions['parsermigration-parsoid-readviews'] = 0; # 0 = 跟随站点默认（即传统解析器）
+
 /// 为了使linter工作，使Parsoid作为扩展加载，添加接入点
 wfLoadExtension( 'Parsoid', "$IP/vendor/wikimedia/parsoid/extension.json" );
 $wgParsoidSettings = [
