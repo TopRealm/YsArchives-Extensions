@@ -217,6 +217,9 @@ $wgJsonConfigs['Chart.JsonConfig'] = [
 wfLoadExtension( 'LabeledSectionTransclusion', "$ysyExtensionsPath/LabeledSectionTransclusion/extension.json" );
 
 wfLoadExtension( 'Linter', "$ysyExtensionsPath/Linter/extension.json" );
+$wgParsoidSettings = [
+    'linting' => true,
+];
 
 wfLoadExtension( 'Lockdown', "$ysyExtensionsPath/Lockdown/extension.json" );
 require_once "$ysySettingsPath/Lockdowns.php";
@@ -287,31 +290,6 @@ $wgParserMigrationEnableParsoidArticlePages = false;
 $wgParserMigrationEnableParsoidDiscussionTools = false;
 $wgParserMigrationEnableQueryString = false; # 禁用 ?useparsoid= 查询参数临时切换，防止绕过用户明确选择
 $wgDefaultUserOptions['parsermigration-parsoid-readviews'] = 0; # 0 = 跟随站点默认（即传统解析器）
-
-/// 为了使linter工作，使Parsoid作为扩展加载，添加接入点
-wfLoadExtension( 'Parsoid', "$IP/vendor/wikimedia/parsoid/extension.json" );
-$wgParsoidSettings = [
-    'useSelser' => true,
-    'linting' => true,
-];
-$wgVisualEditorParsoidAutoConfig = false; #(for Linter, to make work)
-$wgVirtualRestConfig = [
-	'paths' => [],
-	'modules' => [
-		'parsoid' => [
-			'url' => 'https://youshou.wiki/rest.php',
-			'domain' => 'youshou.wiki',
-			'forwardCookies' => true,
-			'restbaseCompat' => false,
-			'timeout' => 30,
-		],
-	],
-	'global' => [
-		'timeout' => 360,
-		'forwardCookies' => false,
-		'HTTPProxy' => null,
-	],
-];
 
 wfLoadExtension( 'PdfHandler', "$ysyExtensionsPath/PdfHandler/extension.json" );
 
