@@ -179,8 +179,6 @@ wfLoadExtension( 'ImageMap', "$ysyExtensionsPath/ImageMap/extension.json" );
 
 wfLoadExtension( 'InputBox', "$ysyExtensionsPath/InputBox/extension.json" );
 
-wfLoadExtension( 'Interwiki', "$ysyExtensionsPath/Interwiki/extension.json" );
-
 wfLoadExtension( 'InterwikiExtracts', "$ysyExtensionsPath/InterwikiExtracts/extension.json" );
 
 // J
@@ -288,10 +286,6 @@ $wgParserMigrationEnableQueryString = false; # 禁用 ?useparsoid= 查询参数�
 $wgDefaultUserOptions['parsermigration-parsoid-readviews'] = 0; # 0 = 跟随站点默认（即传统解析器）
 
 wfLoadExtension( 'PdfHandler', "$ysyExtensionsPath/PdfHandler/extension.json" );
-
-wfLoadExtension( 'PinyinSort', "$ysyExtensionsPath/PinyinSort/extension.json" );
-/// 拼音分类
-$wgCategoryCollation = 'pinyin-noprefix';
 
 wfLoadExtension( 'Poem', "$ysyExtensionsPath/Poem/extension.json" );
 

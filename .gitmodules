@@ -102,10 +102,6 @@
 	path = InputBox
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-InputBox
 	branch = REL1_47
-[submodule "Interwiki"]
-	path = Interwiki
-	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-Interwiki
-	branch = REL1_43
 [submodule "InterwikiExtracts"]
 	path = InterwikiExtracts
 	url = https://git.qiuwen.net.cn/YSARXIV/mediawiki-extensions-InterwikiExtracts
@@ -386,9 +382,6 @@
 	path = AWS
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-AWS
 	branch = master
-[submodule "PinyinSort"]
-	path = PinyinSort
-	url = https://git.qiuwen.net.cn/Fork/mediawiki-extensions-PinyinSort
 [submodule "ShortDescription"]
 	path = ShortDescription
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-ShortDescription

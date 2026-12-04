@@ -54,8 +54,6 @@ git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensio
 timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-InputBox InputBox
 timeout /t 3 /nobreak > NUL
-git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-Interwiki Interwiki
-timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/YSARXIV/mediawiki-extensions-InterwikiExtracts InterwikiExtracts
 timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-LabeledSectionTransclusion LabeledSectionTransclusion
@@ -97,8 +95,6 @@ timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-ParserFunctions ParserFunctions
 timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-PdfHandler PdfHandler
-timeout /t 3 /nobreak > NUL
-git submodule add -b master https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-PinyinSort PinyinSort
 timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-Poem Poem
 timeout /t 3 /nobreak > NUL
