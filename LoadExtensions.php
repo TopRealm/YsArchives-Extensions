@@ -143,8 +143,6 @@ $wgEchoEmailFooterAddress = '有兽档案馆，开放的有兽焉wiki';
 
 wfLoadExtension( 'EmailAuth', "$ysyExtensionsPath/EmailAuth/extension.json" );
 
-#wfLoadExtension( 'EmbedVideo', "$ysyExtensionsPath/EmbedVideo/extension.json" );
-
 wfLoadExtension( 'EventLogging', "$ysyExtensionsPath/EventLogging/extension.json" );
 $wgEventLoggingBaseUri = '/beacon/event';
 #$wgEventLoggingServiceUri = '/beacon/intake-analytics';
@@ -172,8 +170,6 @@ $wgFileImporterRequiredRight = 'import';
 
 // G
 wfLoadExtension( 'Gadgets', "$ysyExtensionsPath/Gadgets/extension.json" );
-
-#wfLoadExtension( 'GrowthExperiments', "$ysyExtensionsPath/GrowthExperiments/extension.json" );
 
 // H
 wfLoadExtension( 'HeaderTabs', "$ysyExtensionsPath/HeaderTabs/extension.json" );
@@ -230,8 +226,8 @@ $wgLoginNotifyAttemptsKnownIP = 5;
 $wgLoginNotifyAttemptsNewIP = 3;
 
 // M
-wfLoadExtension( 'Matomo', "$ysyExtensionsPath/Matomo/extension.json" );
-/// Matomo访问信息收集
+wfLoadExtension( 'MatomoAnalytics', "$ysyExtensionsPath/MatomoAnalytics/extension.json" );
+/// Matomo访问信息收集（配置键迁移见 Ext#14：MatomoAnalytics* 与旧 Matomo 键不兼容）
 require_once "$ysySettingsPath/MatomoSettings.php";
 
 wfLoadExtension( 'MassEditRegex', "$ysyExtensionsPath/MassEditRegex/extension.json" );

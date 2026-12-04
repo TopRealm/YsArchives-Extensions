@@ -44,8 +44,6 @@ git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensio
 timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-Elastica Elastica
 timeout /t 3 /nobreak > NUL
-git submodule add -b master https://git.qiuwen.net.cn/YSARXIV/mediawiki-extensions-EmbedVideo EmbedVideo
-timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/YSARXIV/mediawiki-extensions-EventLogging EventLogging
 timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-FileImporter FileImporter
@@ -72,7 +70,7 @@ git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensio
 timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-MassMessage MassMessage
 timeout /t 3 /nobreak > NUL
-git submodule add -b master https://git.qiuwen.net.cn/Fork/mediawiki-extensions-Matomo Matomo
+git submodule add -b main https://git.qiuwen.net.cn/YSARXIV/MatomoAnalytics MatomoAnalytics
 timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-MediaSearch MediaSearch
 timeout /t 3 /nobreak > NUL
