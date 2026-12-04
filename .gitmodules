@@ -289,7 +289,6 @@
 [submodule "SemanticMediaWiki"]
 	path = SemanticMediaWiki
 	url = https://git.qiuwen.net.cn/YSARXIV/SemanticMediaWiki
-	branch = master
 [submodule "TemplateData"]
 	path = TemplateData
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-TemplateData.git
