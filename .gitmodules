@@ -45,7 +45,7 @@
 [submodule "CodeMirror"]
 	path = CodeMirror
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-CodeMirror
-	branch = REL1_43
+	branch = REL1_47
 [submodule "CollapsibleSidebar"]
 	path = CollapsibleSidebar
 	url = https://git.qiuwen.net.cn/Fork/mediawiki-extensions-CollapsibleSidebar
