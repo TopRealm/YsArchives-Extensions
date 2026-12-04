@@ -51,7 +51,6 @@ wfLoadExtension( 'Chart', "$ysyExtensionsPath/Chart/extension.json" );
 $wgChartServiceUrl = 'https://chart-renderer.qiuwen.net.cn/v1/chart/render';
 
 wfLoadExtension( 'CheckUser', "$ysyExtensionsPath/CheckUser/extension.json" );
-$wgCheckUserEnableSpecialInvestigate = true;
 
 wfLoadExtension( 'CirrusSearch', "$ysyExtensionsPath/CirrusSearch/extension.json" );
 /// CirrusSearch设置
@@ -129,8 +128,6 @@ wfLoadExtension( 'DisableAccount', "$ysyExtensionsPath/DisableAccount/extension.
 wfLoadExtension( 'Disambiguator', "$ysyExtensionsPath/Disambiguator/extension.json" );
 
 wfLoadExtension( 'DiscussionTools', "$ysyExtensionsPath/DiscussionTools/extension.json" );
-$wgDiscussionToolsEnable = true;
-$wgDiscussionToolsEnablePermalinksBackend = true;
 
 wfLoadExtension( 'DynamicPageList4', "$ysyExtensionsPath/DynamicPageList4/extension.json" );
 
@@ -273,17 +270,22 @@ $wgPageImagesAPIDefaultLicense = 'any';
 wfLoadExtension( 'PageForms', "$ysyExtensionsPath/PageForms/extension.json" );
 # PageForms 设置
 $wgPageFormsMaxLocalAutocompleteValues = 500;
-$wgPageFormsRedLinksCheckOnlyLocalProps = true;
 
 wfLoadExtension( 'ParserFunctions', "$ysyExtensionsPath/ParserFunctions/extension.json" );
 
 wfLoadExtension( 'ParserMigration', "$ysyExtensionsPath/ParserMigration/extension.json" );
-/// ParserMigration：全站及所有用户（含未登录用户）默认使用传统解析器渲染，
-/// 仅当用户在参数设置（编辑 → 开发者工具）中明确选择始终使用Parsoid时才以Parsoid渲染
+/// 灰度期全站默认传统解析器（含未登录），仅用户在参数设置明确选择"始终 Parsoid"才切换。
+/// 核心开关置 false：UseParsoidLinksUpdate=null 跟随它，元数据解析亦走传统。
+$wgUseParsoidParser = false;
 $wgParserMigrationEnableParsoidArticlePages = false;
-$wgParserMigrationEnableParsoidDiscussionTools = false;
-$wgParserMigrationEnableQueryString = false; # 禁用 ?useparsoid= 查询参数临时切换，防止绕过用户明确选择
-$wgDefaultUserOptions['parsermigration-parsoid-readviews'] = 0; # 0 = 跟随站点默认（即传统解析器）
+$wgParserMigrationEnableParsoidTalkPages = false;
+$wgParserMigrationEnableParsoidMobileArticlePages = false;
+$wgParserMigrationEnableParsoidMobileTalkPages = false;
+$wgParserMigrationEnableParsoidPercentage = 0;
+$wgParserMigrationEnableQueryString = false; # 禁用 ?useparsoid= 临时切换，防止绕过用户明确选择
+$wgDefaultUserOptions['parsermigration-parsoid-readviews'] = 0; # 0 = 跟随站点默认（传统）
+/// 迁移期隔离 legacy/Parsoid parsercache，回退不互相污染（联动 TopRealm/MediaWiki#109）
+$wgSplitParsoidParserCache = true;
 
 wfLoadExtension( 'PdfHandler', "$ysyExtensionsPath/PdfHandler/extension.json" );
 
@@ -291,7 +293,6 @@ wfLoadExtension( 'Poem', "$ysyExtensionsPath/Poem/extension.json" );
 
 wfLoadExtension( 'Popups', "$ysyExtensionsPath/Popups/extension.json" );
 $wgPopupsHideOptInOnPreferencesPage = true;
-$wgPopupsReferencePreviewsBetaFeature = false;
 
 // Q
 wfLoadExtension( 'QQConnect', "$ysyExtensionsPath/QQConnect/extension.json" );
@@ -318,7 +319,6 @@ wfLoadExtension( 'SandboxLink', "$ysyExtensionsPath/SandboxLink/extension.json" 
 
 wfLoadExtension( 'Scribunto', "$ysyExtensionsPath/Scribunto/extension.json" );
 $wgScribuntoDefaultEngine = 'luasandbox';
-$wgScribuntoUseGeSHi = true;
 $wgScribuntoUseCodeEditor = true;
 
 wfLoadExtension( 'SearchVue', "$ysyExtensionsPath/SearchVue/extension.json" );
@@ -425,16 +425,13 @@ $wgEnabledAudioTranscodeSet = [
     'm4a' => true,    // mp4+aac (mp4a.40.5)
 ];
 // If mp3 source assets can be ingested:
-$wgTmhEnableMp3Uploads = true;
 // If mp4 source assets can be ingested:
 $wgTmhEnableMp4Uploads = true;
 // If you use ffmpeg 2, it can be set to true
-$wgUseFFmpeg2 = false;
 
 wfLoadExtension( 'TitleBlacklist', "$ysyExtensionsPath/TitleBlacklist/extension.json" );
 
 wfLoadExtension( 'TwoColConflict', "$ysyExtensionsPath/TwoColConflict/extension.json" );
-$wgTwoColConflictUseInline = false;
 
 // U
 wfLoadExtension( 'UploadsLink', "$ysyExtensionsPath/UploadsLink/extension.json" );
@@ -449,7 +446,6 @@ wfLoadExtension( 'VEForAll', "$ysyExtensionsPath/VEForAll/extension.json" );
 
 wfLoadExtension( 'VisualEditor', "$ysyExtensionsPath/VisualEditor/extension.json" );
 $wgVisualEditorEnableBetaFeature = true;
-$wgVisualEditorEnableDiffPageBetaFeature = true;
 $wgVisualEditorTabPosition = 'after';
 $wgVisualEditorAvailableNamespaces = [
     'File' => false,
@@ -462,7 +458,6 @@ $wgVisualEditorAvailableNamespaces = [
     'Category' => false,
 ];
 $wgVisualEditorDisableForAnons = true;
-$wgVisualEditorSerializationCacheTimeout = 30;
 
 // W
 wfLoadExtension( 'WebAuthn', "$ysyExtensionsPath/WebAuthn/extension.json" );
