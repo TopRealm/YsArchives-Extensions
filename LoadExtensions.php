@@ -54,6 +54,15 @@ wfLoadExtension( 'CheckUser', "$ysyExtensionsPath/CheckUser/extension.json" );
 
 wfLoadExtension( 'CirrusSearch', "$ysyExtensionsPath/CirrusSearch/extension.json" );
 /// CirrusSearch设置
+$wgCirrusSearchClusters = [
+    'default' => [
+        [
+            'host'   => '127.0.0.1',
+            'port'   => 9200,
+            'scheme' => 'http',
+        ],
+    ],
+];
 $wgSearchType = 'CirrusSearch';
 $wgCirrusSearchUseCompletionSuggester = 'yes';
 $wgCirrusSearchPhraseSuggestUseText = true;
