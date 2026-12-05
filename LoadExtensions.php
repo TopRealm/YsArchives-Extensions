@@ -277,6 +277,7 @@ wfLoadExtension( 'ParserMigration', "$ysyExtensionsPath/ParserMigration/extensio
 /// 灰度期全站默认传统解析器（含未登录），仅用户在参数设置明确选择"始终 Parsoid"才切换。
 /// 核心开关置 false：UseParsoidLinksUpdate=null 跟随它，元数据解析亦走传统。
 $wgUseParsoidParser = false;
+$wgUseParsoidMessages = false;
 $wgParserMigrationEnableParsoidArticlePages = false;
 $wgParserMigrationEnableParsoidTalkPages = false;
 $wgParserMigrationEnableParsoidMobileArticlePages = false;
