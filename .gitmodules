@@ -168,7 +168,7 @@
 	branch = REL1_47
 [submodule "PageImages"]
 	path = PageImages
-	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-PageImages
+	url = https://git.qiuwen.net.cn/YSARXIV/mediawiki-extensions-PageImages
 	branch = REL1_47
 [submodule "ParserFunctions"]
 	path = ParserFunctions
