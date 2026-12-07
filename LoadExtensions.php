@@ -289,6 +289,7 @@ $wgUseParsoidParser = true;
 $wgUseParsoidLinksUpdate = false;
 /// 界面消息解析暂不切换，避免启用仍属实验性的 Parsoid message parser。
 $wgUseParsoidMessages = false;
+$wgParsoidSettings['wt2htmlLimits']['wikitextSize'] = 4 * 1024 * 1024;
 $wgParserMigrationEnableParsoidArticlePages = true;
 $wgParserMigrationEnableParsoidTalkPages = true;
 $wgParserMigrationEnableParsoidMobileArticlePages = true;
