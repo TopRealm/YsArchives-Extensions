@@ -338,7 +338,7 @@ wfLoadExtension( 'SecureLinkFixer', "$ysyExtensionsPath/SecureLinkFixer/extensio
 wfLoadExtension( 'SemanticMediaWiki', "$ysyExtensionsPath/SemanticMediaWiki/extension.json" );
 /// SMW语义维基配置及插件配置、调优
 #$smwgEnabledFulltextSearch = true;
-$smwgQMaxLimit = 5000;
+$smwgQMaxLimit = 2000;
 $smwgQEqualitySupport = 'SOME';
 $smwgQueryResultCacheType = -1;
 $smwgQMaxSize = 10;
