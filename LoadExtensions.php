@@ -283,17 +283,19 @@ $wgPageFormsMaxLocalAutocompleteValues = 500;
 wfLoadExtension( 'ParserFunctions', "$ysyExtensionsPath/ParserFunctions/extension.json" );
 
 wfLoadExtension( 'ParserMigration', "$ysyExtensionsPath/ParserMigration/extension.json" );
-/// 灰度期全站默认传统解析器（含未登录），仅用户在参数设置明确选择"始终 Parsoid"才切换。
-/// 核心开关置 false：UseParsoidLinksUpdate=null 跟随它，元数据解析亦走传统。
-$wgUseParsoidParser = false;
+/// 站点阅读视图默认 Parsoid；用户可在参数设置中选择"从不使用 Parsoid"回退传统解析器。
+$wgUseParsoidParser = true;
+/// SMW 尚不兼容 Parsoid 的链接更新；保留传统解析器生成链接表和派生数据。
+$wgUseParsoidLinksUpdate = false;
+/// 界面消息解析暂不切换，避免启用仍属实验性的 Parsoid message parser。
 $wgUseParsoidMessages = false;
-$wgParserMigrationEnableParsoidArticlePages = false;
-$wgParserMigrationEnableParsoidTalkPages = false;
-$wgParserMigrationEnableParsoidMobileArticlePages = false;
-$wgParserMigrationEnableParsoidMobileTalkPages = false;
-$wgParserMigrationEnableParsoidPercentage = 0;
-$wgParserMigrationEnableQueryString = false; # 禁用 ?useparsoid= 临时切换，防止绕过用户明确选择
-$wgDefaultUserOptions['parsermigration-parsoid-readviews'] = 0; # 0 = 跟随站点默认（传统）
+$wgParserMigrationEnableParsoidArticlePages = true;
+$wgParserMigrationEnableParsoidTalkPages = true;
+$wgParserMigrationEnableParsoidMobileArticlePages = true;
+$wgParserMigrationEnableParsoidMobileTalkPages = true;
+$wgParserMigrationEnableParsoidPercentage = 100;
+$wgParserMigrationEnableQueryString = false; # 保持用户选择以参数设置为准，不开放 ?useparsoid= 覆盖
+$wgDefaultUserOptions['parsermigration-parsoid-readviews'] = 0; # 0 = 跟随站点默认（Parsoid）
 /// 迁移期隔离 legacy/Parsoid parsercache，回退不互相污染（联动 TopRealm/MediaWiki#109）
 $wgSplitParsoidParserCache = true;
 
