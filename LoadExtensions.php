@@ -307,6 +307,10 @@ $wgParserMigrationEnableQueryString = false; # 保持用户选择以参数设置
 $wgDefaultUserOptions['parsermigration-parsoid-readviews'] = 0; # 0 = 跟随站点默认（Parsoid）
 /// 迁移期隔离 legacy/Parsoid parsercache，回退不互相污染（联动 TopRealm/MediaWiki#109）
 $wgSplitParsoidParserCache = true;
+/// Parsoid 预处理时把扩展标签保留为不透明 ExtTagPFragment，而非内联还原成字面标签 wikitext；
+/// 修复 {{#tag:tabber}} 多层嵌套在 Parsoid 下被平铺的问题（T391624，TabberNeue README "Parsoid" 节）。
+/// 实验性开关（1.47+）；若未来核心移除该开关需跟进调整。
+$wgReturnExperimentalPFragmentTypes = [ 'ExtTagPFragment' ];
 
 wfLoadExtension( 'PdfHandler', "$ysyExtensionsPath/PdfHandler/extension.json" );
 
