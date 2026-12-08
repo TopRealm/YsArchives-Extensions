@@ -262,6 +262,14 @@ wfLoadExtension( 'Nuke', "$ysyExtensionsPath/Nuke/extension.json" );
 
 // O
 wfLoadExtension( 'OATHAuth', "$ysyExtensionsPath/OATHAuth/extension.json" );
+/// 自 1.46 起 WebAuthn（安全密钥/通行密钥）已并入 OATHAuth，独立的 WebAuthn 扩展已归档，不再加载。
+/// 通行密钥无密码登录（实验性；要求 HTTPS，且密钥须通过生物识别/PIN 用户验证）。
+$wgOATHPasswordlessLogin = true;
+/// 跨站共享通行密钥时设为根域名；单站默认取 $wgServer，无需设置。
+# $wgWebAuthnRelyingPartyID = 'youshou.wiki';
+# $wgWebAuthnRelyingPartyName = '有兽档案馆';
+/// 1.47 已移除 $wgOATHRequiredForGroups / $wgOATHExclusiveRights，
+/// 强制特定用户组启用 2FA 请改用核心配置 $wgRestrictedGroups（1.46+）：
 
 wfLoadExtension( 'OAuth', "$ysyExtensionsPath/OAuth/extension.json" );
 /// Oauth 秘钥
@@ -473,8 +481,6 @@ $wgVisualEditorAvailableNamespaces = [
 $wgVisualEditorDisableForAnons = true;
 
 // W
-wfLoadExtension( 'WebAuthn', "$ysyExtensionsPath/WebAuthn/extension.json" );
-
 wfLoadExtension( 'Widgets', "$ysyExtensionsPath/Widgets/extension.json" );
 $wgExtensionFunctions[] = function() use ( &$wgGroupPermissions ) {
     // 移除 widgeteditor 权限，防止普通用户编辑 Widgets，提升安全性

@@ -338,10 +338,6 @@
 	path = HeaderTabs
 	url = https://git.qiuwen.net.cn/YSARXIV/mediawiki-extensions-HeaderTabs.git
 	branch = REL1_47
-[submodule "WebAuthn"]
-	path = WebAuthn
-	url = https://git.qiuwen.net.cn/YSARXIV/mediawiki-extensions-WebAuthn.git
-	branch = REL1_47
 [submodule "UploadsLink"]
 	path = UploadsLink
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-UploadsLink
