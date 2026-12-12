@@ -481,6 +481,8 @@ $wgVisualEditorAvailableNamespaces = [
     'Fanmade' => true,
     'Talk' => true,
     'Category' => false,
+    'Template' => false,
+    'Property' => false,
 ];
 $wgVisualEditorDisableForAnons = true;
 
