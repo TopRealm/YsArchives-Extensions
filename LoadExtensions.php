@@ -353,10 +353,10 @@ wfLoadExtension( 'SecureLinkFixer', "$ysyExtensionsPath/SecureLinkFixer/extensio
 wfLoadExtension( 'SemanticMediaWiki', "$ysyExtensionsPath/SemanticMediaWiki/extension.json" );
 /// SMW语义维基配置及插件配置、调优
 #$smwgEnabledFulltextSearch = true;
-$smwgQMaxLimit = 2000;
-$smwgQEqualitySupport = 'SOME';
+$smwgQMaxLimit = 5000;
+$smwgQEqualitySupport = 'some';
 $smwgQueryResultCacheType = -1;
-$smwgQMaxSize = 10;
+$smwgQMaxSize = 16;
 $wgDefaultUserOptions['smw-prefs-general-options-show-entity-issue-panel'] = false;
 
 $wgExtensionFunctions[] = function() use ( &$wgGroupPermissions ) {
