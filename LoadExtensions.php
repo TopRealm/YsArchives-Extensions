@@ -354,6 +354,7 @@ wfLoadExtension( 'SemanticMediaWiki', "$ysyExtensionsPath/SemanticMediaWiki/exte
 /// SMW语义维基配置及插件配置、调优
 #$smwgEnabledFulltextSearch = true;
 $smwgQMaxLimit = 5000;
+$smwgQMaxInlineLimit = 5000;
 $smwgQEqualitySupport = 'some';
 $smwgQueryResultCacheType = -1;
 $smwgQMaxSize = 16;
