@@ -218,7 +218,7 @@ wfLoadExtension( 'LabeledSectionTransclusion', "$ysyExtensionsPath/LabeledSectio
 
 wfLoadExtension( 'Linter', "$ysyExtensionsPath/Linter/extension.json" );
 $wgParsoidSettings = [
-    'linting' => true,
+    'linting' => false,
 ];
 
 wfLoadExtension( 'Lockdown', "$ysyExtensionsPath/Lockdown/extension.json" );
