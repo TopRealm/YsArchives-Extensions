@@ -387,6 +387,67 @@ $wgTabberNeueUpdateLocationOnTabChange = true;
 
 wfLoadExtension( 'Thumbro' , "$ysyExtensionsPath/Thumbro/extension.json" );
 $wgThumbroExposeTestPage = true;
+$wgThumbroOptions = [
+	'image/gif' => [
+		'enabled' => true,
+		'resize' => [ 'options' => [] ],
+		'encode' => [
+			[
+				'encoder' => 'gif2webp',
+				'when' => [ 'animated' => true, 'alpha' => true, 'underThreshold' => true ],
+				'options' => [ 'mixed' => '', 'q' => '80', 'm' => '4' ],
+			],
+			[
+				'encoder' => 'vips-webp',
+				'when' => [ 'animated' => true, 'underThreshold' => true ],
+				'options' => [ 'strip' => 'true', 'Q' => '90' ],
+			],
+			[
+				'encoder' => 'vips-webp',
+				'options' => [ 'strip' => 'true', 'Q' => '90' ],
+			],
+		],
+	],
+	'image/jpeg' => [
+		'enabled' => true,
+		'resize' => [ 'options' => [] ],
+		'encode' => [
+			[
+				'encoder' => 'vips-webp',
+				'options' => [ 'strip' => 'true', 'Q' => '80', 'effort' => '6' ],
+			],
+		],
+	],
+	'image/png' => [
+		'enabled' => true,
+		'resize' => [ 'options' => [] ],
+		'encode' => [
+			[
+				'encoder' => 'vips-webp',
+				'options' => [ 'near_lossless' => 'true', 'Q' => '60', 'strip' => 'true' ],
+			],
+		],
+	],
+	'image/webp' => [
+		'enabled' => true,
+		'resize' => [ 'options' => [] ],
+		'encode' => [
+			[
+				'encoder' => 'vips-webp',
+				'when' => [ 'animated' => true ],
+				'options' => [ 'strip' => 'true', 'Q' => '90' ],
+			],
+			[
+				'encoder' => 'cwebp',
+				'options' => [ 'q' => '80', 'm' => '6' ],
+			],
+			[
+				'encoder' => 'vips-webp',
+				'options' => [ 'strip' => 'true', 'Q' => '90' ],
+			],
+		],
+	],
+];
 
 wfLoadExtension( 'TemplateData', "$ysyExtensionsPath/TemplateData/extension.json" );
 
