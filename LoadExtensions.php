@@ -387,6 +387,8 @@ $wgTabberNeueUpdateLocationOnTabChange = true;
 
 wfLoadExtension( 'Thumbro' , "$ysyExtensionsPath/Thumbro/extension.json" );
 $wgThumbroExposeTestPage = true;
+## 修复 libvips 8.14 下视频 poster(JPEG) 复用 Thumbro webp 参数导致的报错
+## 与默认配置一致，仅删除 image/jpeg 块的 smart_subsample、effort（webp 专属参数）
 $wgThumbroOptions = [
 	'image/gif' => [
 		'enabled' => true,
@@ -414,7 +416,7 @@ $wgThumbroOptions = [
 		'encode' => [
 			[
 				'encoder' => 'vips-webp',
-				'options' => [ 'strip' => 'true', 'Q' => '80', 'effort' => '6' ],
+				'options' => [ 'strip' => 'true', 'Q' => '80' ],
 			],
 		],
 	],
