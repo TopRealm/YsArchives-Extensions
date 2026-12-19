@@ -356,7 +356,8 @@ wfLoadExtension( 'SemanticMediaWiki', "$ysyExtensionsPath/SemanticMediaWiki/exte
 $smwgQMaxLimit = 5000;
 $smwgQMaxInlineLimit = 5000;
 $smwgQEqualitySupport = 'some';
-$smwgQueryResultCacheType = -1;
++$smwgQueryResultCacheType = 'redis-local';   # 查询结果缓存跨进程共享
++$smwgMainCacheType = 'redis-local';          # EntityCache 等，CLI disposeOutdatedEntities 才能与 web 互通
 $smwgQMaxSize = 16;
 $wgDefaultUserOptions['smw-prefs-general-options-show-entity-issue-panel'] = false;
 
