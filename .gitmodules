@@ -186,10 +186,6 @@
 	path = Popups
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-Popups
 	branch = REL1_47
-[submodule "Renameuser"]
-	path = Renameuser
-	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-Renameuser
-	branch = REL1_47
 [submodule "ReplaceText"]
 	path = ReplaceText
 	url = https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-ReplaceText

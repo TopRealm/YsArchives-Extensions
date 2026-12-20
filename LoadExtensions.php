@@ -324,8 +324,6 @@ wfLoadExtension( 'QQConnect', "$ysyExtensionsPath/QQConnect/extension.json" );
 require_once "$ysySettingsPath/QQConnectSettings.php";
 
 // R
-wfLoadExtension( 'Renameuser', "$ysyExtensionsPath/Renameuser/extension.json" );
-
 wfLoadExtension( 'RegexFunctions', "$ysyExtensionsPath/RegexFunctions/extension.json" );
 
 wfLoadExtension( 'RelatedArticles', "$ysyExtensionsPath/RelatedArticles/extension.json" );
