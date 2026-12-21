@@ -570,4 +570,6 @@ $wgWikiLoveGlobal = true;
 #$wgWikiSeoEnableAutoDescription = false;
 
 // Y
+wfLoadExtension( 'YsArchivesFireExtinguisher', "$ysyExtensionsPath/YsArchives-FireExtinguisher/extension.json" );
+
 wfLoadExtension( 'YsArchivesMessages', "$ysyExtensionsPath/YsArchivesMessages/extension.json" );

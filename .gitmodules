@@ -457,3 +457,7 @@
 	path = MatomoAnalytics
 	url = https://git.qiuwen.net.cn/YSARXIV/MatomoAnalytics
 	branch = main
+[submodule "YsArchives-FireExtinguisher"]
+	path = YsArchives-FireExtinguisher
+	url = https://git.qiuwen.net.cn/YSARXIV/YsArchives-FireExtinguisher
+	branch = master
