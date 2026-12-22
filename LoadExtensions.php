@@ -293,8 +293,7 @@ wfLoadExtension( 'ParserFunctions', "$ysyExtensionsPath/ParserFunctions/extensio
 wfLoadExtension( 'ParserMigration', "$ysyExtensionsPath/ParserMigration/extension.json" );
 /// 站点阅读视图默认 Parsoid；用户可在参数设置中选择"从不使用 Parsoid"回退传统解析器。
 $wgUseParsoidParser = true;
-/// SMW 尚不兼容 Parsoid 的链接更新；保留传统解析器生成链接表和派生数据。
-$wgUseParsoidLinksUpdate = false;
+$wgUseParsoidLinksUpdate = true;
 /// 界面消息解析暂不切换，避免启用仍属实验性的 Parsoid message parser。
 $wgUseParsoidMessages = false;
 $wgParsoidSettings['wt2htmlLimits']['wikitextSize'] = 4 * 1024 * 1024;
