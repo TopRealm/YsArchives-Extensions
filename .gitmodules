@@ -14,9 +14,9 @@
 	path = AntiSpoof
 	url = https://git.qiuwen.net.cn/YSARXIV/mediawiki-extensions-AntiSpoof-fork
 	branch = REL1_47
-[submodule "Avatar"]
-	path = Avatar
-	url = https://git.qiuwen.net.cn/YSARXIV/MW-Avatar.git
+[submodule "MW-Avatar-Next"]
+	path = MW-Avatar-Next
+	url = https://git.qiuwen.net.cn/YSARXIV/MW-Avatar-Next.git
 	branch = master
 [submodule "BetaFeatures"]
 	path = BetaFeatures
