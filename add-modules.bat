@@ -6,7 +6,7 @@ git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensio
 timeout /t 3 /nobreak > NUL
 git submodule add -b master https://github.com/TopRealm/mediawiki-extensions-AntiSpoof-fork AntiSpoof
 timeout /t 3 /nobreak > NUL
-git submodule add -b master https://git.qiuwen.wiki/YSARXIV/MW-Avatar.git Avatar
+git submodule add -b master https://git.qiuwen.net.cn/YSARXIV/MW-Avatar-Next.git MW-Avatar-Next
 timeout /t 3 /nobreak > NUL
 git submodule add -b REL1_39 https://git.qiuwen.net.cn/Mirror/mediawiki-extensions-BetaFeatures BetaFeatures
 timeout /t 3 /nobreak > NUL

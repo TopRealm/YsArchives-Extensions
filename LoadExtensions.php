@@ -31,11 +31,12 @@ $wgArticleCreationLandingPage = '有兽档案馆:条目创建向导/navigate';
 
 wfLoadExtension( 'ArticleMetaDescription', "$ysyExtensionsPath/ArticleMetaDescription/extension.json" );
 
-wfLoadExtension( 'Avatar', "$ysyExtensionsPath/Avatar/extension.json" );
+wfLoadExtension( 'MW-Avatar-Next', "$ysyExtensionsPath/MW-Avatar-Next/extension.json" );
 $wgDefaultAvatar = 'https://image.youshou.wiki/avatars/default/default.gif';
 $wgMaxAvatarResolution = 512;
+$wgAllowedAvatarRes = [ 64, 128, 256 ];
 $wgDefaultAvatarRes = 256;
-$wgAvatarEnableS3  = true;
+$wgAvatarEnableS3 = true;
 require_once "$ysySettingsPath/AvatarS3Settings.php";
 
 wfLoadExtension( 'AWS', "$ysyExtensionsPath/AWS/extension.json" );
